@@ -1,0 +1,6 @@
+{
+  "name": "Aurora Protector",
+  "description": "Professional securing, obfuscation, key-generating monetization, and Discord whitelisting service dashboard for Roblox developers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
